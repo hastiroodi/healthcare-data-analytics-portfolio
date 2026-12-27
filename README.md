@@ -42,4 +42,4 @@ Learning Outcome
 
 This project is part of my continuous journey toward becoming a Data Analyst, with a particular interest in healthcare data analytics.
 
-Note: This project uses fictional data for educational purposes. No real patient information is included.
+Note: This project uses fictional data for educational purposes. No real patient information is included.۱
